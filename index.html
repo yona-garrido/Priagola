@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thea Priagola Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+    body {
+    background: rgb(0, 0, 0);
+    color: white;
+    font-family: 'Verdana', sans-serif;
+    scroll-behavior: smooth;
+        }
+
+       
+    .site-header-nav {
+    background-color: #181717;
+    color: #ffffff; 
+    border-bottom: 2px solid #333; 
+    }
+
+    .site-header-nav .navbar-brand {
+    color: #ffffff; 
+    font-family: 'Serif', Lucid Sans;
+    font-size: 1.5em;
+    font-weight: bold;
+    }
+
+    .site-header-nav .nav-link {
+    color: #ffffff;
+    font-size: medium;
+    font-family: 'Segoe UI', sans-serif;
+    transition: color 0.3s ease;
+    word-spacing: 10px;
+    }
+
+    .site-header-nav .nav-link:hover {
+    color: #e30303;
+    }
+
+        #home h1 {
+            font-family: 'Serif', Times New Roman;
+            font-weight: 700;
+            font-size: 60px;
+            letter-spacing: 2px;
+            margin-top: 250px;
+            margin-bottom: 25px;
+        }
+
+        #home h5 {
+            font-family: 'Courier New', serif;
+            font-weight: 400;
+            font-size: 24px;
+            margin-top: 10px;
+            color: #b30303;
+            margin-bottom: 25px;
+        }
+
+        #home p {
+            font-family: 'palatino' serif;
+            font-size: 18px;
+            margin-top: 15px;
+            color: #848282;
+            margin-bottom: 150px;
+        }
+
+
+    section {
+    padding: 100px 0;
+    }
+
+.container {
+    max-width: 1350px; 
+    padding: 20px;
+    text-align: center; 
+}
+
+
+.about-section-container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 40px; 
+    padding: 60px 0;
+}
+
+.about-left-column {
+    flex: 1; 
+    max-width: 500px; 
+}
+
+.about-image {
+    display: block;
+    width: 600px;
+    height: auto;
+    border-radius: 15px;
+    border: 2px solid #bf0505;
+    object-fit: cover;
+}
+
+.about-right-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 60px;
+    color: #ffffff; 
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+    display: inline-block;
+    animation: fadeIn 1.5s ease-in;
+    letter-spacing: 2px;
+    font-family: 'Serif', Times New Roman;
+}
+
+.about-text-content {
+    margin-bottom: 30px;
+}
+
+.about-text-content p {
+    font-size: 1.1rem; 
+    line-height: 1.7;
+    margin-bottom: 20px; 
+    color: #b3b2b2; 
+    font-family: 'Palatino', serif; 
+    font-size: 20px;
+    text-align: left;
+}
+
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.stat-card {
+    background-color: transparent;
+    border: 2px solid  #bf0505;
+    border-radius: 12px;
+    padding: 25px 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: light;
+    color:  #bf0505; 
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+@media (min-width: 768px) { 
+    .about-section-container {
+        flex-direction: row; 
+        align-items: flex-start; 
+        gap: 60px; 
+    }
+
+    .about-left-column {
+        flex: 0 0 45%; 
+        max-width: 45%;
+    }
+
+    .about-right-column {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .section-title {
+        font-size: 3rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .stat-card {
+        padding: 30px 20px;
+    }
+    .stat-number {
+        font-size: 3rem;
+    }
+    .stat-label {
+        font-size: 1.2rem;
+    }
+    }
+   
+
+    #tech {
+        padding-top: 130px;
+        text-align: center;    
+        background: #1b1b1b;    
+    }
+
+    #tech h2 {
+        margin-bottom: 10px;
+        font-family: 'Serif', Times New Roman;
+        font-weight: 700;
+        font-size: 60px;
+    }
+
+    #tech p {
+        color: #aaa;
+        margin-bottom: 40px;
+        font-family: 'Courier New', serif;
+        font-weight: 400;
+        font-size: 24px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .card {
+        border: 1px solid #ff0000;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: left;
+        background: #0a0a0a;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 15px #e54f4f44;
+    }
+
+    .card h3 {
+        margin-bottom: 15px;
+        color: #fcfcfc;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 25px;
+        font-weight: bold;
+    }
+
+    .skill {
+        margin-bottom: 15px;
+    }
+
+    .skill-name {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        margin-bottom: 5px;
+        
+    }
+
+    .bar {
+        width: 100%;
+        height: 8px;
+        background: #222;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .progress {
+        height: 100%;
+        border-radius: 10px;
+    }
+
+    /* Colors */
+    .html { width: 75%; background: #199c8a; }
+    .css { width: 60%; background: #264de4; }
+    .java { width: 70%; background: #f0db4f; }
+    .csharp { width: 78%; background: #3c873a; }
+    .python { width: 80%; background: #9d47c0; }
+    .sqlserver { width: 70%; background: #00758f; }
+    .access { width: 55%; background: #ff4d6d; }
+
+    .tools-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.tools-tags span {
+    padding: 8px 15px;
+    border-radius: 12px;
+    background: #080808;
+    border: 1px solid #653737;
+    color: #ccfff7;
+    font-size: 14px;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.tools-tags span:hover {
+    background: #c04f4f;
+    border-color: #ff0000;
+    transform: translateY(-2px);
+}
+.section {
+    margin-top: 100px;
+    max-width: 900px;
+    margin: 60px auto;
+}
+
+.section h1 {
+    text-align: center;
+    font-family: 'Serif', Times New Roman;
+    font-weight: 700;
+    font-size: 60px;
+    margin-bottom: 10px;
+    padding-top: 30px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 40px;
+    font-family: 'Courier New', serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.project-card {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #5e0404, #040404);
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.project-card img {
+    width: 200px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.project-content {
+    flex: 1;
+}
+
+.project-content h2 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+.project-content p {
+    margin: 0 0 15px 0;
+    line-height: 1.5;
+}
+
+.tags {
+    margin-bottom: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-right: 6px;
+    font-size: 12px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+}
+
+.card {
+        border: 1px solid #ff0000;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: left;
+        background: #0a0a0a;
+        transition: 0.3s;
+    }.card {
+        border: 1px solid #ff0000;
+        border-radius: 15px;
+        padding: 20px;
+        text-align: left;
+        background: #0a0a0a;
+        transition: 0.3s;
+    }
+
+    .sem-section {
+    padding: 60px 40px;
+    padding-bottom: 300px;
+    background: #1b1b1b;
+    padding-top: 100px;
+}
+
+.sem-section h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-family: 'Serif', Times New Roman;
+    font-weight: 700;
+    font-size: 60px;
+    padding-top: 75px;
+}
+
+.sem-subtitle {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 40px;
+    font-family: 'Courier New', serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.sem-container {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 10px;
+    padding-top: 20px;
+    padding-left: 90px;
+}
+
+.sem-card {
+    min-width: 420px;
+    max-width: 420px;
+    background: #0a0a0a;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #bf0505;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    box-shadow: #e36565;
+}
+
+.sem-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px #e54f4f44;
+}
+
+
+.sem-content {
+    padding: 20px;
+}
+
+.sem-content h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.sem-content p {
+    color: #bdbdbd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.tags {
+    margin-top: 15px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 6px;
+    border-radius: 5px;
+    background: #2e0f0f;
+    color: #d35e5e;
+    font-size: 12px;
+}
+
+.links {
+    margin-top: 15px;
+}
+
+.links a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.certification-section {
+    margin-top: 200px;
+    max-width: 900px;
+    margin: 60px auto;
+    padding-bottom: 100px;
+}
+
+.certification-section h1 {
+    text-align: center;
+    font-family: 'Serif', Times New Roman;
+    font-weight: 700;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+#certification h3 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 40px;
+    font-family: 'Courier New', serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+.certification-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.cert-card {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #5e0404, #040404);
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#certification h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 50px;
+}
+#certification h6 {
+    font-family: "Inter", sans-serif;
+    font-weight: medium;
+    font-size: 20px;
+}
+#organizations p {
+    font-family: "Inter", sans-serif;
+    font-weight: light;
+    font-size: 20px;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.cert-card img {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.organizations-section {
+    margin-top: 200px;
+    max-width: 900px;
+    margin: 60px auto;
+    padding-bottom: 100px;
+}
+
+.organizations-section h1 {
+    text-align: center;
+    font-family: 'Serif', Times New Roman;
+    font-weight: 700;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+#organizations h3 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 40px;
+    font-family: 'Courier New', serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+.organizations-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.org-card {
+    display: flex;
+    gap: 25px;
+    padding: 25px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #5e0404, #040404);
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#organizations h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 50px;
+}
+#organizations h6 {
+    font-family: "Inter", sans-serif;
+    font-weight: medium;
+    font-size: 20px;
+}
+#organizations p {
+    font-family: "Inter", sans-serif;
+    font-weight: light;
+    font-size: 20px;
+}
+
+.org-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+
+.org-card img {
+    width: 450px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.org-tags {
+    margin-top: 20px;
+}
+
+.org-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.2);
+
+    border-radius: 6px;
+    margin-right: 6px;
+    
+}
+
+    @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+    }
+
+    .card {
+        border: 2px solid #fff;
+        background: rgba(0,0,0,0.5);
+        color: white;
+        transition: 0.3s;
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        border-color: #ff4d4d;
+    }
+
+   
+    .navbar {
+        background-color: rgba(0,0,0,0.8) !important;
+    }
+
+    form input, form textarea {
+        background: rgba(255,255,255,0.1);
+        color: white;
+        border: 1px solid #fff;
+    }
+
+    form input::placeholder, form textarea::placeholder {
+        color: #ddd;
+    }
+
+    .contact-section {
+        padding: 60px 10%;
+        background: #1b1b1b;;
+        color: white;
+        padding-top: 150px;
+        padding-bottom: 100px;
+    }
+
+    .contact-header {
+        text-align: center;
+        margin-bottom: 40px;
+        
+    }
+
+    .contact-header h2 {
+        font-size: 36px;
+        margin-bottom: 10px;
+        font-family: 'Serif', Times New Roman;
+            font-weight: 700;
+            font-size: 60px;
+    }
+
+    .contact-header p {
+        max-width: 600px;
+        margin: auto;
+        color: #cfd8dc;
+        font-family: 'Courier New', serif;
+            font-weight: 400;
+            font-size: 19px;
+    }
+
+    .contact-container {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .contact-info {
+        flex: 1;
+        min-width: 250px;
+        margin-left: 100px;
+        padding-top: 80px;
+        padding-left: 15px;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .info-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgb(5, 5, 5);
+        color: #0f2b3a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        font-size: 18px;
+    }
+
+    .info-text h4 {
+        margin: 0 0 5px;
+        font-size: 16px;
+        color: #d70000;
+    }
+
+    .info-text p {
+        margin: 0;
+        font-size: 14px;
+        color: #e0e0e0;
+    }
+
+
+    .contact-form {
+        flex: 1;
+        min-width: 300px;
+        color: rgb(253, 251, 251);
+        padding: 30px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, #5e0404, #040404);
+        padding-right: 400px;
+        margin-right: 100px;
+    }
+
+    .contact-form h3 {
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 650px;
+        border: none;
+        border-bottom: 1px solid #aaa;
+        padding: 15px 10px;
+        margin-bottom: 20px;
+        font-size: 14px;
+        outline: none;
+        border-radius: 8px;
+        
+    }
+
+    .contact-form textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    .contact-form button {
+        background: #d40000;
+        color: white;
+        border: none;
+        padding: 15px 20px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: bold;
+        border-radius: 10px;
+        transition: 0.3s;
+        padding-left: 290px;
+        padding-right:300px;
+    }
+
+    .contact-form button:hover {
+        background: #a70000;
+    }
+    
+.footer {
+    background: linear-gradient(to right, #1a0000, #000000);
+    color: #fff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 15px;
+    min-width: 200px;
+}
+
+.footer-section h2,
+.footer-section h3 {
+    margin-bottom: 15px;
+    color: #ff4d4d;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 8px 0;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #ff4d4d;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ff4d4d;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 2px solid #333;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+    @media (max-width: 768px) {
+        .contact-container {
+            flex-direction: column;
+        }
+
+    
+    }
+
+    </style>
+    </head>
+    <body>
+    
+    <!-- Home -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-header-nav">
+    <div class="container">
+        <a class="navbar-brand" href="#">PRIAGOLA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">Profile</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tech">TechStack</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#seminars">Seminars</a></li>
+                <li class="nav-item"><a class="nav-link" href="#certification">Certification</a></li>
+                <li class="nav-item"><a class="nav-link" href="#organizations">Organizations</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+    
+    <section id="home" class="container text-center">
+    <h1 class="display-4"> <b>THEA PRIAGOLA</b> </h1>
+    <h5>USER EXPERIENCE DESIGNER</h5>
+    <p><i>Creates visually compelling and highly functional interfaces.</i> 
+     <br>I bring a creative vision to UI design, developing interfaces that are not only visually
+     <br>compelling but also highly functional, driving user adoption and business success.</p>
+    </section>
+
+    <!-- ABOUT -->
+   <section id="about">
+    <div class="container about-section-container">
+        <div class="about-left-column">
+            <img src="images\yona.jpg" alt="A picture of Yona" class="about-image">
+        </div>
+        <div class="about-right-column">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-text-content">
+                <p>
+                    I am a BSIT student, I'm actively exploring my passion for UI Design by focusing
+                     on how intuitive interfaces can transform complex challenges into seamless digital experiences.
+                </p>
+                <p>
+                    My goal is to understand user needs deeply and translate them into elegant, functional designs
+                     that streamline processes and elevate engagement, believing that great UI design brings both
+                     problem-solving and joy to digital interactions.
+                </p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Organization</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <section id="tech">
+    <h2>Tech Stack</h2>
+    <p>Tech tools that I'm learning and using</p>
+
+    <div class="grid">
+
+        <!-- Frontend -->
+        <div class="card">
+            <h3>Frontend</h3>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>HTML</span><span>75%</span>
+                </div>
+                <div class="bar"><div class="progress html"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>CSS</span><span>60%</span>
+                </div>
+                <div class="bar"><div class="progress css"></div></div>
+            </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="card">
+            <h3>Backend</h3>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Java</span><span>70%</span>
+                </div>
+                <div class="bar"><div class="progress java"></div></div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Python</span><span>80%</span>
+                </div>
+                <div class="bar"><div class="progress python"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">
+                    <span>C#</span><span>75%</span>
+                </div>
+                <div class="bar"><div class="progress csharp"></div></div>
+            </div>
+        </div>
+
+        <!-- Database -->
+        <div class="card">
+            <h3>Database</h3>
+
+            <div class="skill">
+                <div class="skill-name">
+                    <span>SQL Server</span><span>70%</span>
+                </div>
+                <div class="bar"><div class="progress sqlserver"></div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">
+                    <span>Microsoft Access</span><span>55%</span>
+                </div>
+                <div class="bar"><div class="progress access"></div></div>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="card">
+    <h3>Tools</h3>
+    <div class="tools-tags">
+        <span>Figma</span>
+        <span>VS Code</span>
+        <span>Wix</span>
+        <span>Visual Studio</span>
+        <span>Apache NetBeans</span>
+        <span>MS Office Applications</span>
+    </div>
+
+    </div>
+</section>
+    
+   <section id="projects" class="section">
+    <h1>Projects</h1>
+    <p class="subtitle">Building solutions across multiple realities</p>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <img src="images\meowmarket.png">
+            <div class="project-content">
+                <h2>MeowMarket: Market for Cat Lovers</h2>
+                <p>
+                    A mobile application that allows cat lovers to browse and purchase pet supplies.
+                </p>
+                <div class="tags">
+                    <span class="tag">Figma</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="images\pos.jpg">
+            <div class="project-content">
+                <h2>HexaPos: The Hive Cafe Point of Sale System</h2>
+                <p>
+                    A point of sale system designed for The Hive Cafe, streamlining order processing and inventory management.
+                </p>
+                <div class="tags">
+                    <span class="tag">Visual Studio</span>
+                    <span class="tag">C#</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Seminars -->
+    <section id ="seminars", class="sem-section">
+    <h1>Seminars</h1>
+    <p class="sem-subtitle">Seminars and learning engagements</p>
+
+    <div class="sem-container">
+
+         <div class="sem-card">
+            <div class="sem-content">
+                <h2>Freshman Orientation with Syntax Organization</h2>
+                <p>
+                    Freshman orientation at STI Malolos College with the BSIT Syntax Org, was formally introduced to new students. 
+                    This event marked an important opportunity for the organization to welcome and engage incoming freshmen, 
+                    fostering a sense of community and involvement from the very start of their academic journey.
+                </p>
+                <div class="tags">
+                    <span class="tag">2023</span>
+                    <span class="tag">200+ Participants</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sem-card">
+            <div class="sem-content">
+                <h2>SYNTAX Endgame — The Second IT Congress: Gaming Towards Excellence</h2>
+                <p>
+                    Six of the biggest IT communities in the Philippines gathered to talk about the gaming industry in IT and leadership.
+                </p>
+                <div class="tags">
+                    <span class="tag">April 2024</span>
+                    <span class="tag">400+ Participants</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="sem-card">
+            <div class="sem-content">
+                <h2>Bridging Knowledge: Exploring Digital Divide, Cybersecurity and OS Trends, Professionalism in the IT Industry, and Programming</h2>
+                <p>
+                    Provide valuable insights and understanding of various critical topics in the field of Information Technology.
+                </p>
+                <div class="tags">
+                    <span class="tag">December 2024</span>
+                    <span class="tag">200+ Participants</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+ <!-- Certification -->
+<section id="certification" class="section">
+    <h1>Certification</h1>
+    <h3>Showcasing my commitment to growth, innovation, and continuous learning</h3>
+    <div class="cert-container">
+    <div class="cert-card">
+            <img src="images\cert.png">
+            <div class="cert-content">
+                <h2><b>Completing the Systems Integration and Architecture Course.</b></h2>
+                <p>
+                    This certification shows my basic knowledge of SAP Systems Integration and Architecture,
+                     focusing on how SAP modules work together to support efficient business processes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORGANIZATIONS -->
+    <section id="organizations" class="section">
+    <h1>Organizations</h1>
+    <h3>Community that Builds Companionship and Sportsmanship</h3>
+    <div class="organizations-container">
+    <div class="org-card">
+            <img src="images\frx.jpg">
+            <div class="org-content">
+                <h2><b>FRX Esports</b></h2>
+                <p>
+                    An esports organization that focuses on balancing gaming and academics of all aspiring esports students athletes.
+                </p>
+                <h6><i>Event Manager</i></h6>
+                <div class="org-tags">
+                    <span class="tag">2024-2025</span>
+                    <span class="tag">Events: 2+</span>
+                    <span class="tag">Members: 40+</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id = "contact", section class="contact-section">
+    <div class="contact-header">
+        <h2>Contact Me</h2>
+        <p>Your Next Creative Partner Is Just a Message Away!</p>
+    </div>
+
+    <div class="contact-container">
+      
+        <div class="contact-info">
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div class="info-text">
+                    <h4>Address</h4>
+                    <p>San Juan Tuktukan,<br>Guiguinto, Bulacan, 3015</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📞</div>
+                <div class="info-text">
+                    <h4>Contact Number</h4>
+                    <p>+63 955 7551 010</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📩</div>
+                <div class="info-text">
+                    <h4>Email</h4>
+                    <p>theapriagola19@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3><b>Send Message</b></h3>
+            <form onsubmit="showAlert(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Type your Message..." required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+        <script>
+        function showAlert(event) {
+            event.preventDefault(); // prevent page reload
+            alert("Your message has been sent!");
+        }
+        </script>
+
+    </div>
+</section>
+    <footer class="footer">
+    <div class="footer-container">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <div class="footer-section">
+            <h2>Thea Priagola</h2>
+            <p>Aspiring IT Student | UI-UX Designer</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#techstack">Tech Stack</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p><i class="fas fa-envelope"></i> theapraigola19@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +63 955 7551 010</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Thea Priagola | Portfolio</p>
+    </div>
+</footer>
+    </body>
+    </html>
